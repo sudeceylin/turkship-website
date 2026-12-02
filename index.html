@@ -1092,17 +1092,3 @@
     </script>
 </body>
 </html>
-```[cite: 1]
-
-### Küçük Bir Not
-Dosyanın en altındaki `<script>` bloğunda `renderHomeServices()`, `renderCatalogServices()`, `populateServiceSelect()` ve `renderRFQBasket()` fonksiyonları tanımlanmış ancak sayfa ilk açıldığında çağrılmamış görünüyor[cite: 1]. Sayfa açılır açılmaz hizmet kartlarının ve seçicilerin görünmesi için `<script>` kapanışından hemen önce şu satırı ekleyebilirsiniz:
-
-```javascript
-        // Sayfa yüklendiğinde arayüzü başlat
-        document.addEventListener('DOMContentLoaded', () => {
-            renderHomeServices();
-            renderCatalogServices();
-            populateServiceSelect();
-            renderRFQBasket();
-            updateBadges();
-        });
