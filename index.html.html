@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURKSHIP | Marine Industry and Trade Ltd.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#06101F',
+                            900: '#091526',
+                            850: '#0C1A2E',
+                            800: '#12243E',
+                        },
+                        brand: {
+                            sky: '#009FE3',
+                            skyDark: '#0082BA',
+                            deep: '#004B73',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy-950 text-slate-200 font-sans antialiased flex flex-col min-h-screen selection:bg-[#009FE3] selection:text-white">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-[#040B16] text-slate-400 text-xs py-2.5 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <span class="inline-flex items-center gap-2 text-slate-200 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-[#009FE3]"></span>
+                    Turkship Marine Industry and Trade Ltd.
+                </span>
+                <span class="hidden lg:inline text-slate-700">|</span>
+                <span class="hidden lg:inline text-slate-400">
+                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                    Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi 191/82, Tuzla / Istanbul, 34947
+                </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+                <a href="tel:+905013218647" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-[#009FE3]"></i> +90 501 321 8647
+                </a>
+                <a href="tel:+905079080283" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-mobile-screen-button text-[#009FE3]"></i> +90 507 908 02 83
+                </a>
+                <a href="mailto:turkship@gmail.com" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-[#009FE3]"></i> turkship@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Navigation (Strategic Logo Placement 1) -->
+    <header class="bg-navy-900/95 backdrop-blur-md sticky top-0 z-40 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <button type="button" onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left focus:outline-none group">
+                    <div class="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-sm ring-1 ring-[#009FE3]/40 group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Logo">
+                            <g fill="#009FE3">
+                                <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                            </g>
+                            <g fill="#004B73">
+                                <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-extrabold tracking-tight text-white block leading-none">
+                            TURK<span class="text-[#009FE3]">SHIP</span>
+                        </span>
+                        <span class="text-[11px] font-medium tracking-wider text-slate-400 uppercase block mt-1">
+                            Marine Industry and Trade Ltd.
+                        </span>
+                    </div>
+                </button>
+
+                <!-- Desktop 3-Page Navigation -->
+                <nav class="hidden md:flex items-center gap-2">
+                    <button type="button" onclick="navigateTo('home')" id="nav-home" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-[#004B73] text-white border border-[#009FE3]/40 inline-flex items-center gap-2">
+                        <i class="fa-solid fa-ship mr-1.5 text-[#009FE3]"></i> Home &amp; Corporate
+                    </button>
+                    <button type="button" onclick="navigateTo('catalog')" id="nav-catalog" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2">
+                        <i class="fa-solid fa-gears mr-1.5 text-[#009FE3]"></i> Services &amp; Spare Parts
+                    </button>
+                    <button type="button" onclick="navigateTo('rfq')" id="nav-rfq" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2">
+                        <span><i class="fa-solid fa-file-invoice mr-1.5 text-[#009FE3]"></i> Request for Quote (RFQ) &amp; Contact</span>
+                        <span id="rfq-badge-desktop" class="bg-[#009FE3] text-white text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </nav>
+
+                <!-- Mobile Right Controls -->
+                <div class="flex items-center gap-2.5 md:hidden">
+                    <button type="button" onclick="navigateTo('rfq')" class="relative p-2.5 rounded-xl bg-navy-850 text-[#009FE3] border border-slate-700" aria-label="RFQ Basket">
+                        <i class="fa-solid fa-clipboard-list text-lg"></i>
+                        <span id="rfq-badge-mobile" class="absolute -top-1.5 -right-1.5 bg-[#009FE3] text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                    <button type="button" onclick="toggleMobileMenu()" class="p-2.5 rounded-xl bg-navy-850 text-white border border-slate-700 hover:bg-navy-800 focus:outline-none" aria-label="Toggle Menu">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-3 pb-4 space-y-2">
+            <button type="button" onclick="navigateTo('home'); toggleMobileMenu();" id="m-nav-home" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-[#004B73] text-white flex items-center gap-2.5">
+                <i class="fa-solid fa-ship text-[#009FE3] w-5"></i> Home &amp; Corporate
+            </button>
+            <button type="button" onclick="navigateTo('catalog'); toggleMobileMenu();" id="m-nav-catalog" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-navy-850 flex items-center gap-2.5">
+                <i class="fa-solid fa-gears text-[#009FE3] w-5"></i> Services &amp; Spare Parts
+            </button>
+            <button type="button" onclick="navigateTo('rfq'); toggleMobileMenu();" id="m-nav-rfq" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-navy-850 flex items-center justify-between">
+                <span class="flex items-center gap-2.5"><i class="fa-solid fa-file-invoice text-[#009FE3] w-5"></i> Request for Quote (RFQ) &amp; Contact</span>
+                <span id="rfq-badge-drawer" class="bg-[#009FE3] text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-grow">
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 1: HOME & CORPORATE                                              -->
+        <!-- ===================================================================== -->
+        <section id="page-home" class="page-section block">
+
+            <!-- Hero Section (Strategic Logo Placement 2: Background Watermark & Brand Seal) -->
+            <div class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-br from-[#06101F] via-[#0B1B32] to-[#004B73]/40">
+                <!-- Subtle Background Logo Watermark -->
+                <div class="pointer-events-none absolute -right-24 -top-20 w-[480px] h-[480px] opacity-[0.045]" aria-hidden="true">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="#009FE3">
+                            <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                            <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                            <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                            <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                            <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                        </g>
+                        <g fill="#FFFFFF">
+                            <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                            <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                            <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                            <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                            <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <!-- Left Hero Copy -->
+                        <div class="lg:col-span-6 space-y-6">
+                            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-850 border border-[#009FE3]/35 text-sky-300 text-xs font-semibold tracking-wide">
+                                <span class="w-2 h-2 rounded-full bg-[#009FE3]"></span>
+                                Tuzla / Istanbul Maritime &amp; Technical Supply Hub
+                            </div>
+
+                            <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-[1.15]">
+                                Maritime <span class="text-[#009FE3]">Technical Services</span>, Spare Parts &amp; Supply
+                            </h1>
+
+                            <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                                <strong class="text-white">Turkship Marine Industry and Trade Ltd.</strong> supports shipowners and vessel operators across <strong class="text-sky-300">10 official maritime services</strong>—spanning ship repair and maintenance, marine engineering, spare parts and ship supply, and global import &amp; export.
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                                <button type="button" onclick="navigateTo('catalog')" class="px-6 py-3.5 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-bold text-sm transition inline-flex items-center justify-center gap-2 shadow-lg shadow-[#009FE3]/20">
+                                    <i class="fa-solid fa-gears"></i> Services &amp; Spare Parts Catalog
+                                </button>
+                                <button type="button" onclick="navigateTo('rfq')" class="px-6 py-3.5 rounded-xl bg-navy-850 hover:bg-navy-800 text-white font-bold text-sm border border-slate-700 transition inline-flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-file-invoice text-[#009FE3]"></i> Request a Quote (RFQ)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Right Hero Visual Card & Brand Seal -->
+                        <div class="lg:col-span-6">
+                            <div class="relative rounded-2xl overflow-hidden bg-navy-850 border border-slate-700/80 shadow-2xl">
+                                <div class="aspect-[16/10] w-full overflow-hidden bg-navy-900">
+                                    <img src="gemi.png"
+                                         onerror="this.onerror=null; this.src='https://placehold.co/960x600/0C1A2E/009FE3?text=Cargo+Ship+at+Port';"
+                                         class="w-full h-full object-cover">
+                                </div>
+                                <!-- Bottom Corporate Strip & Seal -->
+                                <div class="p-4 sm:p-5 bg-navy-900/95 border-t border-slate-800 flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-11 h-11 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                                            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <g fill="#009FE3">
+                                                    <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                                    <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                                    <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                                    <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                                    <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                                </g>
+                                                <g fill="#004B73">
+                                                    <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                                    <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                                    <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                                    <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                                    <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                                </g>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs font-bold uppercase tracking-wider text-[#009FE3]">Turkship Marine Industry &amp; Trade Ltd.</div>
+                                            <div class="text-sm font-semibold text-white">Tuzla, Istanbul — Technical Service &amp; Supply</div>
+                                        </div>
+                                    </div>
+                                    <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#004B73]/60 border border-[#009FE3]/30 text-xs font-semibold text-sky-200">
+                                        <i class="fa-solid fa-shield-halved text-[#009FE3]"></i> 24/7 Operations
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Key Metrics Strip -->
+            <div class="border-b border-slate-800/80 bg-navy-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-layer-group text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">10</div>
+                                <div class="text-xs font-medium text-slate-400">Official Maritime Services</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-anchor text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">Tuzla</div>
+                                <div class="text-xs font-medium text-slate-400">Istanbul Shipyard Zone</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">24/7</div>
+                                <div class="text-xs font-medium text-slate-400">Technical Service &amp; Supply</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-globe text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">Global</div>
+                                <div class="text-xs font-medium text-slate-400">Import &amp; Export Network</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Corporate Leadership & Tuzla Office Section (Two-Column Aligned Team Cards) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Leadership &amp; Headquarters</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                            Turkship Marine Industry and Trade Ltd.
+                        </h2>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-xl">
+                        Led by experienced marine engineering and operations specialists, our Tuzla / Istanbul office delivers responsive technical support across ports and shipyards.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+                    <!-- Card 1: Ibrahim Gokmen -->
+                    <div class="bg-navy-850 rounded-2xl p-6 sm:p-7 border border-slate-800 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#009FE3] to-[#004B73] text-white font-extrabold text-lg flex items-center justify-center shrink-0 shadow-md">
+                                        IG
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-extrabold text-white">Ibrahim Gokmen</h3>
+                                        <p class="text-sm font-semibold text-[#009FE3]">Marine Chief Engineer &amp; Service Manager</p>
+                                    </div>
+                                </div>
+                                <a href="https://www.linkedin.com/in/ibrahim-g%C3%B6kmen-064127195/recent-activity/all/" target="_blank" rel="noopener noreferrer"
+                                   class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-[#009FE3] text-slate-200 hover:text-white border border-slate-700 text-xs font-bold transition inline-flex items-center gap-1.5 shrink-0">
+                                    <i class="fa-brands fa-linkedin text-[#009FE3]"></i> LinkedIn
+                                </a>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800/80 space-y-2.5 text-sm text-slate-300">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mt-1 w-4 text-center"></i>
+                                    <span>Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi 191/82, Tuzla / Istanbul, 34947</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-phone text-[#009FE3] w-4 text-center"></i>
+                                    <a href="tel:+905013218647" class="hover:text-white font-medium transition">+90 501 321 8647</a>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-envelope text-[#009FE3] w-4 text-center"></i>
+                                    <a href="mailto:turkship@gmail.com" class="hover:text-white font-medium transition">turkship@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-3">
+                            <a href="tel:+905013218647" class="flex-1 py-2.5 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-phone mr-1.5"></i> Call Now
+                            </a>
+                            <a href="mailto:turkship@gmail.com" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-slate-200 border border-slate-700 text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-envelope mr-1.5 text-[#009FE3]"></i> Send Email
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Dursun Emirhan Gokmen -->
+                    <div class="bg-navy-850 rounded-2xl p-6 sm:p-7 border border-slate-800 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#004B73] to-[#009FE3] text-white font-extrabold text-lg flex items-center justify-center shrink-0 shadow-md">
+                                        DG
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-extrabold text-white">Dursun Emirhan Gokmen</h3>
+                                        <p class="text-sm font-semibold text-[#009FE3]">Technical Operations &amp; Spare Parts Specialist</p>
+                                    </div>
+                                </div>
+                                <a href="https://www.linkedin.com/in/dursun-emirhan-g%C3%B6kmen-193523208" target="_blank" rel="noopener noreferrer"
+                                   class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-[#009FE3] text-slate-200 hover:text-white border border-slate-700 text-xs font-bold transition inline-flex items-center gap-1.5 shrink-0">
+                                    <i class="fa-brands fa-linkedin text-[#009FE3]"></i> LinkedIn
+                                </a>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800/80 space-y-2.5 text-sm text-slate-300">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mt-1 w-4 text-center"></i>
+                                    <span>Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi No:141/82, Tuzla / Istanbul</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-mobile-screen-button text-[#009FE3] w-4 text-center"></i>
+                                    <a href="tel:+905079080283" class="hover:text-white font-medium transition">+90 507 908 02 83</a>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-envelope text-[#009FE3] w-4 text-center"></i>
+                                    <a href="mailto:turkshiptechnic@gmail.com" class="hover:text-white font-medium transition">turkshiptechnic@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-3">
+                            <a href="tel:+905079080283" class="flex-1 py-2.5 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-phone mr-1.5"></i> Call Now
+                            </a>
+                            <a href="mailto:turkshiptechnic@gmail.com" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-slate-200 border border-slate-700 text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-envelope mr-1.5 text-[#009FE3]"></i> Send Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 Official Services Overview -->
+            <div class="bg-navy-900/70 border-t border-slate-800/80 py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Our Capabilities</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                                10 Official Maritime &amp; Supply Services
+                            </h2>
+                        </div>
+                        <button type="button" onclick="navigateTo('catalog')" class="px-5 py-2.5 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs sm:text-sm font-bold transition inline-flex items-center gap-2 self-start md:self-auto">
+                            Explore Full Catalog <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div id="home-services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <!-- Populated dynamically with the 10 official services -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 2: SERVICES & SPARE PARTS                                        -->
+        <!-- ===================================================================== -->
+        <section id="page-catalog" class="page-section hidden">
+            <!-- Page Header -->
+            <div class="bg-navy-900 border-b border-slate-800 py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Catalog &amp; Logistics</span>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Services &amp; Spare Parts</h1>
+                        <p class="text-sm text-slate-400 mt-2 max-w-2xl">
+                            Filter our 10 official services by category or search keyword, and add items directly to your quote basket.
+                        </p>
+                    </div>
+                    <button type="button" onclick="navigateTo('rfq')" class="px-5 py-3 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-bold text-sm transition inline-flex items-center gap-2 self-start md:self-auto shrink-0">
+                        <i class="fa-solid fa-file-invoice"></i> Go to RFQ Basket (<span id="catalog-rfq-count">0</span>)
+                    </button>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+
+                <!-- Spare Parts & Dispatch Showcase -->
+                <div class="bg-navy-850 rounded-2xl border border-slate-800 overflow-hidden shadow-lg">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                        <div class="lg:col-span-5 bg-navy-950 relative min-h-[260px]">
+                            <img src="image_e55680.png"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/800x600/0C1A2E/009FE3?text=TURKSHIP+Ship+Spares+in+Transit';"
+                                 alt="TURKSHIP Marine Services — Ship Spares in Transit"
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center space-y-4">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#004B73]/50 border border-[#009FE3]/30 text-sky-300 font-bold text-xs uppercase tracking-wider w-fit">
+                                <i class="fa-solid fa-box-open text-[#009FE3]"></i> Ship Spares in Transit &amp; Logistics
+                            </div>
+                            <h2 class="text-xl sm:text-2xl font-extrabold text-white">
+                                TURKSHIP Marine Services — Marine Spare Parts Supply &amp; Dispatch Operations
+                            </h2>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Under <strong class="text-white">Spare Parts Supply</strong> and <strong class="text-white">Ship Supply</strong>, custom-crated components with complete transit and customs documentation are dispatched directly from our Tuzla hub to vessels on schedule.
+                            </p>
+                            <div class="flex flex-wrap gap-3 pt-2">
+                                <button type="button" onclick="addServiceToRFQ('Spare Parts Supply')" class="px-5 py-2.5 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                                    <i class="fa-solid fa-plus"></i> + Add to RFQ (Spare Parts Supply)
+                                </button>
+                                <button type="button" onclick="addServiceToRFQ('Ship Supply')" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-slate-200 border border-slate-700 text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                                    <i class="fa-solid fa-plus text-[#009FE3]"></i> + Add to RFQ (Ship Supply)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category Filter Tabs & Live Search -->
+                <div class="bg-navy-850 p-5 rounded-2xl border border-slate-800">
+                    <div class="flex flex-col lg:flex-row gap-4 justify-between items-stretch lg:items-center">
+                        <div class="flex flex-wrap gap-2" id="category-tabs">
+                            <button type="button" onclick="selectCategory('All')" data-cat="All" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-[#009FE3] text-white">
+                                All (10)
+                            </button>
+                            <button type="button" onclick="selectCategory('Technical & Engineering')" data-cat="Technical & Engineering" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Technical &amp; Engineering (7)
+                            </button>
+                            <button type="button" onclick="selectCategory('Supply & Logistics')" data-cat="Supply & Logistics" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Supply &amp; Logistics (2)
+                            </button>
+                            <button type="button" onclick="selectCategory('Foreign Trade')" data-cat="Foreign Trade" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Foreign Trade (1)
+                            </button>
+                        </div>
+
+                        <div class="relative w-full lg:w-80">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                            <input type="text" id="service-search" oninput="renderCatalogServices()" placeholder="Search service name or scope..."
+                                   class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#009FE3] focus:border-[#009FE3]">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10 Official Service Cards (3-Column Equal Height Grid) -->
+                <div id="catalog-services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <!-- Empty Search State -->
+                <div id="no-services-found" class="hidden text-center py-12 bg-navy-850 rounded-2xl border border-slate-800">
+                    <i class="fa-solid fa-magnifying-glass text-3xl text-slate-500 mb-3"></i>
+                    <h3 class="text-base font-bold text-white">No matching services found</h3>
+                    <button type="button" onclick="resetCatalogFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-[#009FE3] text-white text-xs font-bold">
+                        Reset Filters
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 3: REQUEST FOR QUOTE (RFQ) & CONTACT                             -->
+        <!-- ===================================================================== -->
+        <section id="page-rfq" class="page-section hidden">
+            <!-- Page Header -->
+            <div class="bg-navy-900 border-b border-slate-800 py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Request For Quote &amp; Contact</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Request for Quote (RFQ) &amp; Contact</h1>
+                    <p class="text-sm text-slate-400 mt-2 max-w-2xl">
+                        Select from our 10 official services in your RFQ basket and submit your vessel and port details to generate an instant quote reference.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- Left Column (8 cols): Branded RFQ Basket + Quote Request Form -->
+                    <div class="lg:col-span-8 space-y-8">
+
+                        <!-- Official Form Header (Strategic Logo Placement 3) + RFQ Basket -->
+                        <div class="bg-navy-850 rounded-2xl border border-slate-800 overflow-hidden shadow-lg">
+                            <!-- Official Form Header -->
+                            <div class="p-6 bg-navy-900 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                                        <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Official RFQ Header Logo">
+                                            <g fill="#009FE3">
+                                                <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                                <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                                <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                                <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                                <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                            </g>
+                                            <g fill="#004B73">
+                                                <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                                <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                                <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                                <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                                <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs font-bold uppercase tracking-wider text-[#009FE3] block">Official Request for Quote (RFQ)</span>
+                                        <h2 class="text-lg font-extrabold text-white">Turkship Marine Industry and Trade Ltd.</h2>
+                                    </div>
+                                </div>
+                                <button type="button" onclick="navigateTo('catalog')" class="text-xs font-bold text-sky-300 hover:text-white transition self-start sm:self-center">
+                                    + Back to Catalog
+                                </button>
+                            </div>
+
+                            <div class="p-6 space-y-5">
+                                <!-- Quick Service Selector (10 Official Services) -->
+                                <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+                                    <label for="rfq-service-select" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                                        Quick Add from 10 Official Services
+                                    </label>
+                                    <div class="flex flex-col sm:flex-row gap-3">
+                                        <select id="rfq-service-select" class="flex-grow px-3.5 py-2.5 rounded-xl border border-slate-700 bg-navy-850 text-sm text-white font-medium focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                            <!-- Populated dynamically with the 10 services -->
+                                        </select>
+                                        <button type="button" onclick="addFromSelect()" class="px-5 py-2.5 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white text-sm font-bold transition shrink-0 inline-flex items-center justify-center gap-1.5">
+                                            <i class="fa-solid fa-plus"></i> + Add to RFQ
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- RFQ Basket Items -->
+                                <div id="rfq-basket-container" class="space-y-3">
+                                    <!-- Populated dynamically -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vessel & Contact Quote Form -->
+                        <div class="bg-navy-850 rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-lg">
+                            <h2 class="text-xl font-extrabold text-white mb-1">Vessel &amp; Contact Information</h2>
+                            <p class="text-xs text-slate-400 mb-6">
+                                Submitting this form generates a unique RFQ reference number for your inquiry.
+                            </p>
+
+                            <form id="rfq-form" onsubmit="handleRFQSubmit(event)" class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="vessel-name" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Vessel Name *</label>
+                                        <input type="text" id="vessel-name" required placeholder="e.g., M/V TURKSHIP"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="imo-number" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">IMO Number *</label>
+                                        <input type="text" id="imo-number" required placeholder="e.g., IMO 9345678"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="port-location" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Port / Shipyard Location *</label>
+                                        <input type="text" id="port-location" required placeholder="e.g., Tuzla / Istanbul"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="eta-date" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Estimated Time of Arrival (ETA)</label>
+                                        <input type="date" id="eta-date"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <div>
+                                        <label for="sender-name" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Full Name / Company *</label>
+                                        <input type="text" id="sender-name" required placeholder="Your Name or Company"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="sender-email" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Email Address *</label>
+                                        <input type="email" id="sender-email" required placeholder="name@company.com"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="sender-phone" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Phone Number *</label>
+                                        <input type="tel" id="sender-phone" required placeholder="+90 5XX XXX XX XX"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="rfq-notes" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Technical Notes / Part Numbers</label>
+                                    <textarea id="rfq-notes" rows="4" placeholder="Specify equipment maker/model, OEM part numbers, service scope, or delivery window..."
+                                              class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-4 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-extrabold text-sm sm:text-base transition inline-flex items-center justify-center gap-2 shadow-lg shadow-[#009FE3]/20">
+                                    <i class="fa-solid fa-paper-plane"></i> Submit Quote Request
+                                </button>
+                            </form>
+
+                            <!-- Reference Confirmation Box -->
+                            <div id="rfq-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-[#004B73]/30 border border-[#009FE3]/50 text-white">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-full bg-[#009FE3] text-white flex items-center justify-center shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-check text-sm"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">Your Quote Request Has Been Logged</h3>
+                                        <p id="rfq-confirmation-details" class="text-xs sm:text-sm font-semibold text-sky-300 mt-1"></p>
+                                        <p class="text-xs text-slate-300 mt-1.5">
+                                            For direct dispatch or engineering inquiries, contact <a href="mailto:turkship@gmail.com" class="underline text-white">turkship@gmail.com</a> or <a href="mailto:turkshiptechnic@gmail.com" class="underline text-white">turkshiptechnic@gmail.com</a>.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (4 cols): Tuzla Headquarters Contact Card -->
+                    <div class="lg:col-span-4 space-y-6">
+                        <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 space-y-6 shadow-lg">
+                            <div class="border-b border-slate-800 pb-4">
+                                <span class="text-xs font-bold uppercase tracking-wider text-[#009FE3]">Headquarters &amp; Contact</span>
+                                <h2 class="text-lg font-extrabold text-white mt-1">Turkship Marine Industry and Trade Ltd.</h2>
+                            </div>
+
+                            <!-- Ibrahim Gokmen -->
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-sm font-extrabold text-white">Ibrahim Gokmen</span>
+                                    <a href="https://www.linkedin.com/in/ibrahim-g%C3%B6kmen-064127195/recent-activity/all/" target="_blank" rel="noopener noreferrer" class="text-xs text-[#009FE3] hover:underline font-semibold">
+                                        <i class="fa-brands fa-linkedin mr-1"></i>LinkedIn
+                                    </a>
+                                </div>
+                                <div class="text-xs text-sky-300 font-medium">Marine Chief Engineer &amp; Service Manager</div>
+                                <p class="text-xs text-slate-400 leading-relaxed pt-1">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                                    Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi 191/82, Tuzla / Istanbul, 34947
+                                </p>
+                                <div class="pt-1 space-y-1.5 text-xs">
+                                    <a href="tel:+905013218647" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-phone text-[#009FE3] w-4"></i> +90 501 321 8647
+                                    </a>
+                                    <a href="mailto:turkship@gmail.com" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-envelope text-[#009FE3] w-4"></i> turkship@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Dursun Emirhan Gokmen -->
+                            <div class="border-t border-slate-800 pt-5 space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-sm font-extrabold text-white">Dursun Emirhan Gokmen</span>
+                                    <a href="https://www.linkedin.com/in/dursun-emirhan-g%C3%B6kmen-193523208" target="_blank" rel="noopener noreferrer" class="text-xs text-[#009FE3] hover:underline font-semibold">
+                                        <i class="fa-brands fa-linkedin mr-1"></i>LinkedIn
+                                    </a>
+                                </div>
+                                <div class="text-xs text-sky-300 font-medium">Technical Operations &amp; Spare Parts Specialist</div>
+                                <p class="text-xs text-slate-400 leading-relaxed pt-1">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                                    Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi No:141/82, Tuzla / Istanbul
+                                </p>
+                                <div class="pt-1 space-y-1.5 text-xs">
+                                    <a href="tel:+905079080283" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-mobile-screen-button text-[#009FE3] w-4"></i> +90 507 908 02 83
+                                    </a>
+                                    <a href="mailto:turkshiptechnic@gmail.com" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-envelope text-[#009FE3] w-4"></i> turkshiptechnic@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Strategic Logo Placement 4) -->
+    <footer class="bg-[#040B16] text-slate-400 border-t border-slate-800/80 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+                <!-- Brand Column -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Footer Logo">
+                                <g fill="#009FE3">
+                                    <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                    <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                    <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                    <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                    <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                </g>
+                                <g fill="#004B73">
+                                    <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                    <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                    <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                    <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                    <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-lg font-extrabold text-white block leading-none">
+                                TURK<span class="text-[#009FE3]">SHIP</span>
+                            </span>
+                            <span class="text-[11px] text-slate-400">Marine Industry and Trade Ltd.</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-400">
+                        Aydintepe Mah. Sahil Bulvari, Alize Is Merkezi 191/82 (No:141/82), Tuzla / Istanbul, 34947
+                    </p>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="space-y-2 text-xs">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Contact</h3>
+                    <p>Ibrahim Gokmen: <a href="tel:+905013218647" class="text-slate-300 hover:text-[#009FE3]">+90 501 321 8647</a></p>
+                    <p>Dursun Emirhan Gokmen: <a href="tel:+905079080283" class="text-slate-300 hover:text-[#009FE3]">+90 507 908 02 83</a></p>
+                    <p>Email: <a href="mailto:turkship@gmail.com" class="text-slate-300 hover:text-[#009FE3]">turkship@gmail.com</a> • <a href="mailto:turkshiptechnic@gmail.com" class="text-slate-300 hover:text-[#009FE3]">turkshiptechnic@gmail.com</a></p>
+                </div>
+
+                <!-- Pages Column -->
+                <div class="space-y-2 text-xs">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Pages</h3>
+                    <ul class="space-y-2">
+                        <li><button type="button" onclick="navigateTo('home')" class="hover:text-[#009FE3] transition">Home &amp; Corporate</button></li>
+                        <li><button type="button" onclick="navigateTo('catalog')" class="hover:text-[#009FE3] transition">Services &amp; Spare Parts</button></li>
+                        <li><button type="button" onclick="navigateTo('rfq')" class="hover:text-[#009FE3] transition">Request for Quote (RFQ) &amp; Contact</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Piri Reis University YBS215 Project Credit -->
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; Turkship Marine Industry and Trade Ltd.</p>
+                <div class="px-4 py-2 rounded-xl bg-navy-900 border border-slate-800 text-slate-300 font-medium text-center">
+                    Piri Reis University YBS215 Introduction to Web Design — <strong class="text-white">Sude Ceylin Gokmen &amp; Esmanur Torun</strong>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Logic (JavaScript) -->
+    <script>
+        // Exact 10 Official Services (Excluding Agency Services, Fuel Supply, and Provision Supply)
+        const OFFICIAL_SERVICES = [
+            { id: 's-01', name: 'Ship Repair', summary: 'Hull, machinery, and onboard structural repair services', category: 'Technical & Engineering', icon: 'fa-hammer' },
+            { id: 's-02', name: 'Ship Maintenance', summary: 'Preventive and scheduled vessel maintenance operations', category: 'Technical & Engineering', icon: 'fa-screwdriver-wrench' },
+            { id: 's-03', name: 'Technical Services', summary: 'Onboard mechanical, electrical, and systems servicing', category: 'Technical & Engineering', icon: 'fa-gears' },
+            { id: 's-04', name: 'Marine Engineering', summary: 'Applied marine engineering and system troubleshooting', category: 'Technical & Engineering', icon: 'fa-compass-drafting' },
+            { id: 's-05', name: 'Installation', summary: 'Marine machinery and shipboard equipment installation', category: 'Technical & Engineering', icon: 'fa-industry' },
+            { id: 's-06', name: 'Inspection & Reporting', summary: 'Condition assessments, surveys, and technical reporting', category: 'Technical & Engineering', icon: 'fa-clipboard-check' },
+            { id: 's-07', name: 'Technical Consultancy', summary: 'Advisory support for fleet operations and technical projects', category: 'Technical & Engineering', icon: 'fa-user-tie' },
+            { id: 's-08', name: 'Spare Parts Supply', summary: 'OEM and marine-grade spare parts procurement and dispatch', category: 'Supply & Logistics', icon: 'fa-boxes-stacked' },
+            { id: 's-09', name: 'Ship Supply', summary: 'Deck, engine, and general shipboard store supply', category: 'Supply & Logistics', icon: 'fa-ship' },
+            { id: 's-10', name: 'Import & Export', summary: 'Cross-border maritime equipment and trade logistics', category: 'Foreign Trade', icon: 'fa-globe' }
+        ];
+
+        let activeCategory = 'All';
+        let rfqBasket = [];
+
+        // 3-Page SPA Navigation
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-section').forEach(sec => {
+                sec.classList.add('hidden');
+                sec.classList.remove('block');
+            });
+
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.remove('hidden');
+                target.classList.add('block');
+            }
+
+            // Desktop Active Tab Styling
+            ['home', 'catalog', 'rfq'].forEach(id => {
+                const btn = document.getElementById('nav-' + id);
+                const mBtn = document.getElementById('m-nav-' + id);
+                if (btn) {
+                    if (id === pageId) {
+                        btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-[#004B73] text-white border border-[#009FE3]/40 inline-flex items-center gap-2';
+                    } else {
+                        btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2';
+                    }
+                }
+                if (mBtn) {
+                    if (id === pageId) {
+                        mBtn.classList.add('bg-[#004B73]', 'text-white');
+                        mBtn.classList.remove('text-slate-300');
+                    } else {
+                        mBtn.classList.remove('bg-[#004B73]', 'text-white');
+                        mBtn.classList.add('text-slate-300');
+                    }
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            if (!menu) return;
+            const isHidden = menu.classList.contains('hidden');
+            if (isHidden) {
+                menu.classList.remove('hidden');
+                if (icon) icon.className = 'fa-solid fa-xmark text-xl';
+            } else {
+                menu.classList.add('hidden');
+                if (icon) icon.className = 'fa-solid fa-bars text-xl';
+            }
+        }
+
+        // Page 1: 10 Official Services Grid
+        function renderHomeServices() {
+            const container = document.getElementById('home-services-grid');
+            if (!container) return;
+
+            container.innerHTML = OFFICIAL_SERVICES.map((srv, idx) => {
+                const escapedName = srv.name.replace(/'/g, "\\'");
+                return `
+                    <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 hover:border-[#009FE3]/60 transition flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 border border-slate-700 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid ${srv.icon} text-base"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[11px] font-bold text-[#009FE3] tracking-wider block">${String(idx + 1).padStart(2, '0')} • ${srv.category}</span>
+                                <h3 class="text-base font-extrabold text-white mt-0.5">${srv.name}</h3>
+                                <p class="text-xs font-medium text-slate-400 mt-0.5">${srv.summary}</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="addServiceToRFQ('${escapedName}')"
+                                class="w-full py-2 px-3.5 rounded-xl bg-navy-900 hover:bg-[#004B73] text-slate-200 hover:text-white border border-slate-700 hover:border-[#009FE3]/50 text-xs font-bold transition flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-plus text-[#009FE3]"></i> + Add to RFQ
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Page 2: Category Filtering & Catalog Cards
+        function selectCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                if (btn.getAttribute('data-cat') === category) {
+                    btn.className = 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-[#009FE3] text-white';
+                } else {
+                    btn.className = 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700';
+                }
+            });
+            renderCatalogServices();
+        }
+
+        function resetCatalogFilters() {
+            const searchInput = document.getElementById('service-search');
+            if (searchInput) searchInput.value = '';
+            selectCategory('All');
+        }
+
+        function renderCatalogServices() {
+            const grid = document.getElementById('catalog-services-grid');
+            const emptyBox = document.getElementById('no-services-found');
+            const searchInput = document.getElementById('service-search');
+            if (!grid || !emptyBox) return;
+
+            const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+            const filtered = OFFICIAL_SERVICES.filter(srv => {
+                const matchesCat = activeCategory === 'All' || srv.category === activeCategory;
+                const matchesQuery = !query ||
+                    srv.name.toLowerCase().includes(query) ||
+                    srv.summary.toLowerCase().includes(query) ||
+                    srv.category.toLowerCase().includes(query);
+                return matchesCat && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyBox.classList.remove('hidden');
+                return;
+            }
+
+            emptyBox.classList.add('hidden');
+            grid.innerHTML = filtered.map(srv => {
+                const escapedName = srv.name.replace(/'/g, "\\'");
+                return `
+                    <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 hover:border-[#009FE3]/60 transition flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <div class="w-11 h-11 rounded-xl bg-navy-900 border border-slate-700 text-[#009FE3] flex items-center justify-center shrink-0">
+                                    <i class="fa-solid ${srv.icon} text-base"></i>
+                                </div>
+                                <span class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-[#004B73]/50 border border-[#009FE3]/30 text-sky-300">
+                                    ${srv.category}
+                                </span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white">${srv.name}</h3>
+                            <p class="text-sm font-medium text-slate-400 mt-1">${srv.summary}</p>
+                        </div>
+                        <button type="button" onclick="addServiceToRFQ('${escapedName}')"
+                                class="w-full py-2.5 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-plus"></i> + Add to RFQ
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Page 3: Quick Service Selector Dropdown
+        function populateServiceSelect() {
+            const select = document.getElementById('rfq-service-select');
+            if (!select) return;
+            select.innerHTML = OFFICIAL_SERVICES.map(srv =>
+                `<option value="${srv.name}">${srv.name} — ${srv.category}</option>`
+            ).join('');
+        }
+
+        function addFromSelect() {
+            const select = document.getElementById('rfq-service-select');
+            if (!select || !select.value) return;
+            addServiceToRFQ(select.value);
+        }
+
+        // RFQ Basket Operations
+        function addServiceToRFQ(serviceName) {
+            const existing = rfqBasket.find(item => item.name === serviceName);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                rfqBasket.push({ name: serviceName, qty: 1 });
+            }
+            updateBadges();
+            renderRFQBasket();
+            showToast(`"${serviceName}" added to your RFQ basket.`);
+        }
+
+        function changeBasketQty(index, delta) {
+            if (!rfqBasket[index]) return;
+            rfqBasket[index].qty += delta;
+            if (rfqBasket[index].qty <= 0) {
+                rfqBasket.splice(index, 1);
+            }
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        function removeBasketItem(index) {
+            if (!rfqBasket[index]) return;
+            rfqBasket.splice(index, 1);
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        function updateBadges() {
+            const total = rfqBasket.reduce((sum, item) => sum + item.qty, 0);
+            ['rfq-badge-desktop', 'rfq-badge-mobile', 'rfq-badge-drawer', 'catalog-rfq-count'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = total;
+            });
+        }
+
+        function renderRFQBasket() {
+            const container = document.getElementById('rfq-basket-container');
+            if (!container) return;
+
+            if (rfqBasket.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-7 px-4 rounded-xl bg-navy-900 border border-dashed border-slate-700">
+                        <p class="text-sm text-slate-400">
+                            Your RFQ basket is currently empty. Add items using the quick selector above or from the <strong class="text-slate-200">Services &amp; Spare Parts</strong> catalog.
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = rfqBasket.map((item, idx) => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-navy-900 border border-slate-800">
+                    <div class="font-bold text-sm text-white">${item.name}</div>
+                    <div class="flex items-center gap-2 self-end sm:self-center">
+                        <div class="flex items-center bg-navy-850 border border-slate-700 rounded-lg overflow-hidden">
+                            <button type="button" onclick="changeBasketQty(${idx}, -1)" class="px-2.5 py-1 text-slate-300 hover:bg-navy-800 font-bold" aria-label="Decrease Quantity">-</button>
+                            <span class="px-3 py-1 text-xs font-extrabold text-white">${item.qty}</span>
+                            <button type="button" onclick="changeBasketQty(${idx}, 1)" class="px-2.5 py-1 text-slate-300 hover:bg-navy-800 font-bold" aria-label="Increase Quantity">+</button>
+                        </div>
+                        <button type="button" onclick="removeBasketItem(${idx})" class="p-2 text-slate-400 hover:text-rose-400 rounded-lg transition" title="Remove Item" aria-label="Remove Item">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // RFQ Form Submission
+        function handleRFQSubmit(event) {
+            event.preventDefault();
+            const vesselName = document.getElementById('vessel-name').value.trim();
+            const imoNumber = document.getElementById('imo-number').value.trim();
+            const portLocation = document.getElementById('port-location').value.trim();
+            const refCode = 'TS-RFQ-' + Math.floor(100000 + Math.random() * 900000);
+
+            const box = document.getElementById('rfq-confirmation');
+            const details = document.getElementById('rfq-confirmation-details');
+            if (box && details) {
+                details.textContent = `Reference No: ${refCode} • Vessel: ${vesselName} (${imoNumber}) • Port: ${portLocation}`;
+                box.classList.remove('hidden');
+            }
+
+            showToast(`Quote request created (${refCode}).`);
+            document.getElementById('rfq-form').reset();
+            rfqBasket = [];
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        // Toast Notification
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const toast = document.createElement('div');
+            toast.className = 'bg-navy-850 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 border-l-4 border-l-[#009FE3] text-xs sm:text-sm font-medium flex items-center gap-2.5 pointer-events-auto';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-[#009FE3]"></i><span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
+```[cite: 1]
+
+### Küçük Bir Not
+Dosyanın en altındaki `<script>` bloğunda `renderHomeServices()`, `renderCatalogServices()`, `populateServiceSelect()` ve `renderRFQBasket()` fonksiyonları tanımlanmış ancak sayfa ilk açıldığında çağrılmamış görünüyor[cite: 1]. Sayfa açılır açılmaz hizmet kartlarının ve seçicilerin görünmesi için `<script>` kapanışından hemen önce şu satırı ekleyebilirsiniz:
+
+```javascript
+        // Sayfa yüklendiğinde arayüzü başlat
+        document.addEventListener('DOMContentLoaded', () => {
+            renderHomeServices();
+            renderCatalogServices();
+            populateServiceSelect();
+            renderRFQBasket();
+            updateBadges();
+        });
